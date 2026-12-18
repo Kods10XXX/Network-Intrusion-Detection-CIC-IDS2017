@@ -20,3 +20,5 @@ models/*.joblib
 # Fichiers système
 .DS_Store
 Thumbs.db
+
+.github/modernize/

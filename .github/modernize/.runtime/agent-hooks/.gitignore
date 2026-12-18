@@ -1,6 +1,0 @@
-data/processed/
-reports/soutenance/
-__pycache__/
-*.pyc
-.venv/
-.ipynb_checkpoints/
