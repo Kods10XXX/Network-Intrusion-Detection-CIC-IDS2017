@@ -1,0 +1,16 @@
+label,effectif,pourcentage,famille
+DoS Hulk,172833,39.6,DoS
+DDoS,128014,29.33,DDoS
+Benign,100000,22.91,Benign
+DoS GoldenEye,10282,2.36,DoS
+FTP-Patator,5931,1.36,Brute Force
+DoS slowloris,5374,1.23,DoS
+DoS Slowhttptest,5228,1.2,DoS
+SSH-Patator,3219,0.74,Brute Force
+PortScan,1953,0.45,PortScan
+Web Attack Brute Force,1470,0.34,Web
+Bot,1434,0.33,Bot
+Web Attack XSS,652,0.15,Web
+Infiltration,36,0.01,Infiltration
+Web Attack Sql Injection,21,0.0,Web
+Heartbleed,11,0.0,Heartbleed

@@ -1,0 +1,13 @@
+etiquette_reelle,prediction_random_forest,confiance_random_forest,score_attaque_random_forest,score_isolation_forest,erreur_autoencodeur,decision_hybride,variables_rf_globales,variables_ae_les_plus_ecartees
+Benign,Benign,0.925,0.075,-0.237,0.353,Benign,"Init Bwd Win Bytes, Fwd Packet Length Max, Fwd Seg Size Min, Flow Duration, Fwd Header Length","SYN Flag Count, Fwd PSH Flags, Flow Packets/s"
+Bot,Benign,0.726,0.274,-0.239,0.193,Benign,"Init Bwd Win Bytes, Fwd Packet Length Max, Fwd Seg Size Min, Flow Duration, Fwd Header Length","PSH Flag Count, Bwd IAT Total, Flow Duration"
+DDoS,DDoS,1.0,1.0,-0.282,0.109,DDoS,"Init Bwd Win Bytes, Fwd Packet Length Max, Fwd Seg Size Min, Flow Duration, Fwd Header Length","ACK Flag Count, Fwd Seg Size Min, Flow Packets/s"
+DoS GoldenEye,DoS GoldenEye,1.0,1.0,-0.103,5.139,DoS GoldenEye,"Init Bwd Win Bytes, Fwd Packet Length Max, Fwd Seg Size Min, Flow Duration, Fwd Header Length","Bwd Packet Length Std, Bwd Packet Length Max, Packet Length Variance"
+DoS Hulk,DoS Hulk,0.984,1.0,-0.13,2.115,DoS Hulk,"Init Bwd Win Bytes, Fwd Packet Length Max, Fwd Seg Size Min, Flow Duration, Fwd Header Length","Bwd Packet Length Std, Avg Packet Size, Bwd Packet Length Mean"
+DoS Slowhttptest,DoS Slowhttptest,1.0,1.0,-0.003,5.739,DoS Slowhttptest,"Init Bwd Win Bytes, Fwd Packet Length Max, Fwd Seg Size Min, Flow Duration, Fwd Header Length","Bwd IAT Std, Fwd IAT Std, Bwd IAT Min"
+DoS slowloris,DoS slowloris,0.7,0.907,-0.269,0.222,DoS slowloris,"Init Bwd Win Bytes, Fwd Packet Length Max, Fwd Seg Size Min, Flow Duration, Fwd Header Length","Init Bwd Win Bytes, Init Fwd Win Bytes, PSH Flag Count"
+FTP-Patator,Web Attack Brute Force,0.327,0.728,-0.281,0.114,Web Attack Brute Force,"Init Bwd Win Bytes, Fwd Packet Length Max, Fwd Seg Size Min, Flow Duration, Fwd Header Length","URG Flag Count, Init Bwd Win Bytes, ACK Flag Count"
+Heartbleed,Heartbleed,0.964,0.983,0.08,11.533,Heartbleed,"Init Bwd Win Bytes, Fwd Packet Length Max, Fwd Seg Size Min, Flow Duration, Fwd Header Length","Bwd Packet Length Max, Bwd Packet Length Mean, Packet Length Max"
+Infiltration,Infiltration,0.872,0.95,0.068,652.492,Infiltration,"Init Bwd Win Bytes, Fwd Packet Length Max, Fwd Seg Size Min, Flow Duration, Fwd Header Length","Fwd Packets Length Total, Subflow Fwd Bytes, Active Mean"
+PortScan,Benign,0.298,0.702,-0.262,0.146,Benign,"Init Bwd Win Bytes, Fwd Packet Length Max, Fwd Seg Size Min, Flow Duration, Fwd Header Length","PSH Flag Count, Init Fwd Win Bytes, Down/Up Ratio"
+SSH-Patator,SSH-Patator,0.953,0.961,-0.256,0.114,SSH-Patator,"Init Bwd Win Bytes, Fwd Packet Length Max, Fwd Seg Size Min, Flow Duration, Fwd Header Length","PSH Flag Count, Init Fwd Win Bytes, Fwd Seg Size Min"
