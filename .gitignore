@@ -22,3 +22,7 @@ models/*.joblib
 Thumbs.db
 
 .github/modernize/
+
+reports/soutenance/
+.github/modernize/
+~$*
